@@ -1,1 +1,59 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BRO Mobility</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f8f3;font-family:Arial,sans-serif;color:#183b28}
+header{background:#087b43;color:white;padding:25px 20px;border-radius:0 0 25px 25px}
+.logo{font-size:38px;font-weight:900;letter-spacing:2px}
+header p{margin:5px 0}
+main{padding:20px}
+h2{font-size:21px}
+.location{background:white;padding:15px;border-radius:14px;margin:15px 0}
+input{width:100%;padding:13px;border:0;border-bottom:1px solid #ddd;font-size:15px}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.service{background:white;border-radius:16px;padding:20px 10px;text-align:center;font-size:17px;font-weight:bold;border:1px solid #e4eee5}
+.emoji{font-size:35px;display:block;margin-bottom:8px}
+button{background:#087b43;color:white;border:0;padding:15px;border-radius:12px;width:100%;font-size:17px;margin-top:18px}
+footer{text-align:center;padding:25px;color:#68806e}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">BRO</div>
+<p>Mobility – Your Ride, Your Way</p>
+<p>Welcome to your journey!</p>
+</header>
+<main>
+<h2>Where would you like to go?</h2>
+<div class="location">
+<input id="pickup" placeholder="📍 Enter pickup location">
+<input id="destination" placeholder="🏁 Enter destination">
+</div>
+<h2>Choose Your Service</h2>
+<div class="services">
+<div class="service"><span class="emoji">🏍️</span>Bike</div>
+<div class="service"><span class="emoji">🛺</span>Auto</div>
+<div class="service"><span class="emoji">🚗</span>Car</div>
+<div class="service"><span class="emoji">🚌</span>Bus</div>
+<div class="service"><span class="emoji">⚡</span>Electric Scooter</div>
+<div class="service"><span class="emoji">🚘</span>Car Rental</div>
+</div>
+<button onclick="bookRide()">Continue</button>
+</main>
+<footer>© 2026 BRO Mobility</footer>
+<script>
+function bookRide(){
+let p=document.getElementById('pickup').value;
+let d=document.getElementById('destination').value;
+if(!p||!d){alert('Please enter pickup and destination');return;}
+alert('Welcome to BRO! Booking feature is coming soon.');
+}
+</script>
+</body>
+</html>
